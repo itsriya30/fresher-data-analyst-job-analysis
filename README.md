@@ -28,23 +28,23 @@ Which skills and roles appear most in fresher-level analyst job postings in Indi
 
 Step	 	   File	                                                What it does
 
-1		filter\_jobs.py	                               		 Kept analyst titles with minimum experience of 0-1 years
+1		    filter\_jobs.py	                                 		 Kept analyst titles with minimum experience of 0-1 years
 
-2		check\_data.py, inspect\_data.py		Checked missing values and duplicates
+2		    check\_data.py, inspect\_data.py		                Checked missing values and duplicates
 
-3		clean\_data.py	                           	Removed 1 repeated jobId, labelled roles, blanked hidden salaries
+3		    clean\_data.py	                                   	Removed 1 repeated jobId, labelled roles, blanked hidden salaries
 
-4		check\_duplicates.py				Treated same title, company, location and description as likely reposts; removed 3 rows (assumption, as job IDs differed)
+4	    	check\_duplicates.py		                        		Treated same title, company, location and description as likely reposts; removed 3 rows (assumption, as job IDs differed)
 
-5		skills.py, clean\_skills.py			Split skill tags, merged Excel and SQL variants, removed general words
+5	    	skills.py, clean\_skills.py	                    		Split skill tags, merged Excel and SQL variants, removed general words
 
-6		clean\_company.py				Standardised the HSBC spelling only
+6	    	clean\_company.py                            				Standardised the HSBC spelling only
 
-7		charts.py							Made the charts
+7	    	charts.py			                              				Made the charts
 
-8		analysis.sql						MySQL queries on role, company and location counts
-
-9  		Excel 							Built a bar chart and PivotTables, and cross-checked role counts with COUNTIF
+8		    analysis.sql		                            				MySQL queries on role, company and location counts
+  
+9  	    	Excel 					                              		Built a bar chart and PivotTables, and cross-checked role counts with COUNTIF
 
 
 
